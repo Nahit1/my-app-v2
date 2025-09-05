@@ -1,0 +1,91 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  color: white;
+  background-color: #ea2264;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.25s;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+button:hover {
+  background-color: #81032d;
+}
+
+.container {
+  background-color: #0d1164;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 400px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list-item {
+  margin: 5px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ea2264;
+}
+.item-text {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.todo-checkbox {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #ea2264;
+  border-radius: 4px;
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.todo-checkbox:checked {
+  background-color: #ea2264; /* mor ton */
+  border-color: #ea2264;
+}
+
+.todo-checkbox:checked::after {
+  content: "✔";
+  color: white;
+  font-size: 14px;
+  position: absolute;
+  top: 0;
+  left: 2px;
+}
+
+span {
+  font-size: 18px;
+}
